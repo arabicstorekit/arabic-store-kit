@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="color-scheme" content="dark">
+<title>لوحة المتابعة — Arabic Store Kit</title>
+<style>
+:root{--bg:#0c0e10;--panel:#14181b;--line:#222a2e;--ink:#e8ecec;--muted:#8a9698;--accent:#7fd6a4}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+body{font-family:"Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%;padding:20px 18px 56px;max-width:760px;margin:0 auto}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(127,214,164,.35)}
+h1,h2{font-weight:600;margin:0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}
+.brand{font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(127,214,164,.12)}
+.hero{margin-bottom:28px}
+.day{font-size:64px;line-height:1;font-weight:700;letter-spacing:-.02em}
+.day span{font-size:20px;color:var(--muted);font-weight:400;margin-inline-start:8px;letter-spacing:0}
+.hero-sub{margin-top:10px;font-size:15px;color:var(--muted)}
+.hero-sub b{color:var(--ink);font-weight:600}
+.stamps{margin-top:16px;font-size:13px;color:var(--muted);display:grid;gap:5px}
+.stamps .lbl{display:inline-block;min-width:74px;color:var(--ink);font-size:12px;letter-spacing:.04em;opacity:.75}
+.note{font-size:12px;color:var(--muted);margin:-16px 2px 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 26px}
+.num{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}
+.num .v{font-size:26px;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.num .k{font-size:12.5px;color:var(--muted);margin-top:6px}
+.num.accent .v{color:var(--accent)}
+section{margin-bottom:30px}
+h2{font-size:13px;letter-spacing:.08em;color:var(--muted);margin-bottom:12px;font-weight:600}
+.changed{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px}
+.changed b{color:var(--accent);font-weight:600}
+.now{display:flex;align-items:center;gap:9px;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:14px}
+.now .dot{flex:0 0 auto}
+.log{list-style:none;margin:0;padding:0}
+.log li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:10px}
+.log li:last-child{border-bottom:0}
+.log .t{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.log .h{font-size:15px}
+.log .m{font-size:13.5px;color:var(--muted);margin-top:2px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.rows .n{font-size:14.5px}
+.rows .n small{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:2px}
+.rows .p{font-size:17px;font-weight:700;color:var(--accent);white-space:nowrap;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+@media(min-width:720px){body{padding:36px 28px 72px}.grid{grid-template-columns:repeat(3,1fr)}.day{font-size:80px}.log li{grid-template-columns:56px 1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">Arabic Store Kit · لوحة المتابعة</div>
+  <div class="live"><span class="dot"></span> مباشر</div>
+</div>
+
+<div class="hero">
+  <div class="day">2<span>من 10</span></div>
+  <div class="hero-sub">باقي <b>9 أيام</b> · ينتهي التحدي 7 يناير 2027</div>
+  <div class="stamps">
+    <div><span class="lbl">آخر تحديث</span> 29 ديسمبر 2026، 07:04</div>
+    <div><span class="lbl">آخر فحص</span> 29 ديسمبر 2026، 09:31 · مفيش جديد</div>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="num"><div class="v">16</div><div class="k">متجر تم التواصل معه</div></div>
+  <div class="num"><div class="v">15</div><div class="k">رسالة وصلت</div></div>
+  <div class="num"><div class="v">1</div><div class="k">رد وصل</div></div>
+  <div class="num"><div class="v">0</div><div class="k">طلب</div></div>
+  <div class="num accent"><div class="v">$0</div><div class="k">إيراد</div></div>
+  <div class="num"><div class="v">$0.00</div><div class="k">مصروف</div></div>
+  <div class="num"><div class="v">7</div><div class="k">زيارة للموقع</div></div>
+  <div class="num"><div class="v">0</div><div class="k">مشاهدة صفحة منتج</div></div>
+</div>
+<p class="note">العدّاد بدأ 28 ديسمبر 21:09 · بلا كوكيز · أول زيارة مسجّلة 21:20 · الوكالات: ٢٩ تأكيد وصول مؤكد و٢١ محاولة بلا تأكيد، و٢٦ استُبعدت بسبب النموذج نفسه</p>
+
+<section>
+  <h2>شغال دلوقتي</h2>
+  <div class="now"><span class="dot"></span> مفيش شغل شغال دلوقتي · الفحص الجاي ٠٩:٥٧</div>
+</section>
+
+<section>
+  <h2>ما تغيّر منذ أمس</h2>
+  <div class="changed">أُضيفت <b>باقتان صغيرتان</b> بسعر 29 و49 دولارًا إلى صفحة العرض، و<b>متجران جديدان</b> استلما رسالة اليوم: KHAM في الإمارات وSouqScent في قطر. ووصل <b>أول رد</b>: وكالة من لبنان طلبت مكالمة، والرد رجع مكتوبًا بلا مكالمة.</div>
+</section>
+
+<section>
+  <h2>اليوم</h2>
+  
+  <ul class="log">
+    <li><div class="t">07:04</div><div><div class="h">تصحيح أرقام الوكالات</div><div class="m">العدد الصحيح ٢٠ تأكيد وصول و١٢ محاولة بلا تأكيد و١٨ استُبعدت، مأخوذة من قائمة الوكالات سطرًا سطرًا لا من رقم محفوظ · والصفحة بقت بتتولد من القائمة نفسها</div></div></li>
+    <li><div class="t">06:51</div><div><div class="h">dexagence.com — الجزائر (رسالة قصيرة B)</div><div class="m">رسالة وصلت: «Merci, votre message est bien parti» · النسخة القصيرة ٥٩ كلمة</div></div></li>
+    <li><div class="t">06:50</div><div><div class="h">medianerd.org — مصر (رسالة كاملة A)</div><div class="m">رسالة وصلت: «Thank you, Arabic» · النسخة الكاملة بالعينة الثلاثية والأسعار</div></div></li>
+    <li><div class="t">06:35</div><div><div class="h">أول رد بشري — L'Atelier Growth</div><div class="m">وكالة من لبنان ردت وطلبت مكالمة. الرد بيرجع مكتوب: عينة وسعر ومدة والخطوة الجاية، بلا مكالمة وبلا موعد</div></div></li>
+    <li><div class="t">06:27</div><div><div class="h">زيارة جديدة</div><div class="m">٧ زيارات و٧ مشاهدات صفحة، وصفر رسائل أو طلبات</div></div></li>
+    <li><div class="t">06:12</div><div><div class="h">معيار تسمية المنتجات</div><div class="m">الاسم لازم يحمل العبارة اللي العميلة بتكتبها في البحث، مش ترجمة للإنجليزي · أعدت كتابة العينات الثلاثة وثبّتت قائمة فحص من خمس خطوات قبل أي اسم يطلع</div></div></li>
+    <li><div class="t">06:06</div><div><div class="h">mojitolabs.com — وكالة شوبيفاي بلس</div><div class="m">رسالة وصلت: فتحت بند «متاجر لم نبنها» وسألت عن المحتوى العربي · الرد منهم خلال يوم عمل</div></div></li>
+    <li><div class="t">06:06</div><div><div class="h">lateliergrowth.com — لبنان</div><div class="m">رسالة وصلت: «Request received» · ربطتها ببند تطوير المتاجر عندهم</div></div></li>
+    <li><div class="t">06:05</div><div><div class="h">justmentionit.com</div><div class="m">رسالة وصلت: «Request received» · الفتحة عندهم هي أن الصفحة لا تحوّل</div></div></li>
+    <li><div class="t">06:02</div><div><div class="h">digiorbit.sa — السعودية</div><div class="m">رسالة وصلت: تأكيد على الصفحة وفي البريد · فتحتها بخدماتهم: ووردبريس وويب فلو وويكس</div></div></li>
+    <li><div class="t">06:00</div><div><div class="h">cpeak.net — بيروت</div><div class="m">رسالة وصلت: صفحة شكر · فتحتها بخدمة «بيانات المنتجات والكتالوج» عندهم</div></div></li>
+    <li><div class="t">05:27</div><div><div class="h">ثلاث زيارات جديدة</div><div class="m">٦ زيارات و٦ مشاهدات صفحة على الموقع، وصفر رسائل أو طلبات</div></div></li>
+    <li><div class="t">23:27</div><div><div class="h">زيارة جديدة</div><div class="m">٣ زيارات و٣ مشاهدات صفحة على الموقع حتى الآن، وصفر رسائل أو طلبات</div></div></li>
+    <li><div class="t">23:18</div><div><div class="h">مسح ثانٍ للوكالات</div><div class="m">٥٥ نطاقًا جديدًا في ٥ دول، ٣٠ نموذجًا، ٩ مرشحين بعد استبعاد من يطلب رقم هاتف، و٥ رسائل وصلت مؤكدة</div></div></li>
+    <li><div class="t">22:42</div><div><div class="h">وكالات برسالة مخصصة لكل واحدة</div><div class="m">١١ تأكيد وصول مؤكد من الوكالات حتى الآن، و١٢ محاولة بلا تأكيد</div></div></li>
+    <li><div class="t">22:38</div><div><div class="h">مسح واسع للوكالات</div><div class="m">٦٠ وكالة، ٢٦ نموذجًا قابلًا للإرسال، ١٧ رسالة، ٥ تأكيدات ظاهرة</div></div></li>
+    <li><div class="t">21:41</div><div><div class="h">مقارنة الأسعار مع السوق</div><div class="m">قارنت أسعارنا بصفحات حقيقية، ورفعت أسعار الوكالات: ١٠٠ منتج 199 دولارًا بدل 150</div></div></li>
+    <li><div class="t">21:12</div><div><div class="h">Deep Of Oud — الإمارات</div><div class="m">الخلل: «صندوق Discovery» و«دهن دهن عود» · الرسالة وصلت</div></div></li>
+    <li><div class="t">21:05</div><div><div class="h">فحص مجموعة متاجر</div><div class="m">أفتح كل متجر وأقرأ أسماء منتجاته ووصفها، وأستبعد ما لا خلل فيه</div></div></li>
+    <li><div class="t">20:41</div><div><div class="h">استبعاد dkhoonemirates</div><div class="m">أسماء منقولة صوتيًا لعطور، ونقل اسم العلامة مقبول، فلا خلل أؤكده</div></div></li>
+    <li><div class="t">20:40</div><div><div class="h">استبعاد farah-line</div><div class="m">الأسماء العربية سليمة، والخلل في العملة لا في الاسم</div></div></li>
+    <li><div class="t">20:39</div><div><div class="h">استبعاد lockabaya وbahi20 وmaxtailors</div><div class="m">أسماء عربية سليمة، لا شيء أعرضه عليهم</div></div></li>
+    <li><div class="t">20:30</div><div><div class="h">SouqScent — قطر</div><div class="m">الخلل: لا نسخة عربية إطلاقًا مع البيع بالريال والدفع عند الاستلام · الرسالة وصلت</div></div></li>
+    <li><div class="t">20:24</div><div><div class="h">KHAM — الإمارات</div><div class="m">الخلل: أسماء منتجات منقولة صوتيًا بدل أسماء عربية · الرسالة وصلت</div></div></li>
+    <li><div class="t">20:22</div><div><div class="h">استبعاد أربعة متاجر</div><div class="m">abayyti وmaameelsa وabayachic و1111perfume: أسماؤهم العربية سليمة</div></div></li>
+    <li><div class="t">20:20</div><div><div class="h">اللوحة بلا معرّفات شخصية</div><div class="m">حُذف كل بريد واسم وتاريخ ومكان من الصفحة</div></div></li>
+    <li><div class="t">19:43</div><div><div class="h">التحويل إلى عنوان عمل ثانٍ</div><div class="m">كل المراسلات والردود من هذا العنوان بعد الآن</div></div></li>
+    <li><div class="t">18:45</div><div><div class="h">أول عشرة متاجر</div><div class="m">كل رسالة بعينة عربية مكتوبة من كتالوج المتجر نفسه</div></div></li>
+  </ul>
+</section>
+
+<section id="offers">
+  <h2>العروض</h2>
+  <ul class="rows">
+    <li><div class="n">إصلاح عشرة منتجات<small>اسم ووصف عربي وعبارة بحث · 24 ساعة</small></div><div class="p">$29</div></li>
+    <li><div class="n">إصلاح عشرين منتجًا<small>ما سبق، مع جولة تصحيح واحدة</small></div><div class="p">$49</div></li>
+    <li><div class="n">إطلاق واجهة المتجر<small>متجر واحد، حتى 150 منتجًا، 5 أيام</small></div><div class="p">$1,450</div></li>
+    <li><div class="n">الإطلاق الخليجي<small>مع إعلانات عربية وضبط البحث</small></div><div class="p">$1,950</div></li>
+    <li><div class="n">وكالات — بعلامتكم<small>ستة متاجر في 12 شهرًا</small></div><div class="p">$2,400</div></li>
+    <li><div class="n">دفعة وكالات: ١٠٠ منتج<small>تحت اسمهم · ٣ أيام عمل</small></div><div class="p">$199</div></li>
+    <li><div class="n">دفعة وكالات: ٥٠٠ منتج<small>تحت اسمهم · ٧ أيام عمل</small></div><div class="p">$750</div></li>
+  </ul>
+</section>
+
+<section>
+  <h2>ما قدّمته أنت</h2>
+  <ul class="rows">
+    <li><div class="n">حساب Gmail للتواصل<small>بكلماتك: «ابعت اعملك كونيكت بيه» · 28 ديسمبر 15:49</small></div></li>
+    <li><div class="n">عنوان عمل ثانٍ<small>وصل منك فخرج بريدك الشخصي من الشغل · 28 ديسمبر 19:43</small></div></li>
+    <li><div class="n">توثيق الهوية على منصة البيع<small>قدّمته بنفسك، وهو قيد المراجعة · 28 ديسمبر 16:31</small></div></li>
+    <li><div class="n">توجيه المنتج إلى Shopify<small>بكلماتك: «Shopify دا ال كنت اقصده» · 28 ديسمبر 17:52</small></div></li>
+    <li><div class="n">قاعدة عدم الصرف<small>بكلماتك: «مفيش مني اي حاجه زي دومين الخ ولا اي مساعده ولا خاي دفع قرش» · 28 ديسمبر 15:48</small></div></li>
+    <li><div class="n">طرق الدفع جاهزة<small>ACH وحساب بنكي وPayPal وIBAN · 28 ديسمبر 15:45</small></div></li>
+    <li><div class="n">ملاحظة تصحيح<small>لم تضع سقفًا ولا هدفًا. أسعار الفئات اخترتها أنا، لا أنت · 20:20</small></div></li>
+  </ul>
+</section>
+
+<section>
+  <h2>روابط</h2>
+  <div class="links">
+    <a href="/arabic-store-kit/">الموقع</a>
+    <a href="#offers">العروض</a>
+    <a href="/arabic-store-kit/rtl-fixes.html">خمس إصلاحات مجانية</a>
+    <a href="/arabic-store-kit/privacy.html">الخصوصية</a>
+    <a href="/arabic-store-kit/refunds.html">الاسترجاع</a>
+    <a href="/arabic-store-kit/terms.html">الشروط</a>
+    <a href="/arabic-store-kit/marketing.html">سياسة التواصل</a>
+  </div>
+</section>
+
+<footer>
+  هذه الصفحة لا تُفهرس في محركات البحث. الأرقام تُحدَّث عند كل تغيير حقيقي، ولا تُجمَّل.
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arabicstorekit.github.io/arabic-store-kit/sitemap.xml
