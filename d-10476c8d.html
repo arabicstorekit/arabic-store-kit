@@ -60,11 +60,11 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-si
 </div>
 
 <div class="hero">
-  <div class="day">2<span>من 10</span></div>
-  <div class="hero-sub">باقي <b>9 أيام</b> · ينتهي التحدي 7 يناير 2027</div>
+  <div class="day">3<span>من 10</span></div>
+  <div class="hero-sub">باقي <b>7 أيام</b> · ينتهي التحدي 7 يناير 2027</div>
   <div class="stamps">
-    <div><span class="lbl">آخر تحديث</span> ٣٠ ديسمبر 2026، ٧:٣٦ م</div>
-    <div><span class="lbl">آخر فحص</span> ٣٠ ديسمبر 2026، 20:05 · مفيش ردود بشرية</div>
+    <div><span class="lbl">آخر تحديث</span> ٣٠ ديسمبر 2026، ٧:٤١ م</div>
+    <div><span class="lbl">آخر فحص</span> ٣٠ ديسمبر 2026، 19:41 · مفيش ردود بشرية</div>
   </div>
 </div>
 
@@ -75,10 +75,10 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-si
   <div class="num"><div class="v">0</div><div class="k">طلب</div></div>
   <div class="num accent"><div class="v">$0</div><div class="k">إيراد</div></div>
   <div class="num"><div class="v">$0.00</div><div class="k">مصروف</div></div>
-  <div class="num"><div class="v">7</div><div class="k">زيارة للموقع</div></div>
+  <div class="num"><div class="v">7</div><div class="k">زيارة للموقع في ٣ أيام</div></div>
   <div class="num"><div class="v">0</div><div class="k">مشاهدة صفحة منتج</div></div>
 </div>
-<p class="note">العدّاد بدأ 28 ديسمبر 21:09 · بلا كوكيز · أول زيارة مسجّلة 21:20 · الوكالات: ٢٩ تأكيد وصول مؤكد و٢١ محاولة بلا تأكيد، و٢٧ استُبعدت بسبب النموذج نفسه</p>
+<p class="note">العدّاد بدأ 28 ديسمبر 21:09 · بلا كوكيز · أول زيارة مسجّلة 21:20 · ٧ زيارات في ٣ أيام و٠ مشاهدة لصفحة منتج، وهذا كل ما وصل للموقع · الوكالات: ٢٩ تأكيد وصول مؤكد و٢١ محاولة بلا تأكيد، و٢٧ استُبعدت بسبب النموذج نفسه</p>
 
 <section>
   <h2>شغال دلوقتي</h2>
@@ -261,5 +261,25 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-si
 <footer>
   هذه الصفحة لا تُفهرس في محركات البحث. الأرقام تُحدَّث عند كل تغيير حقيقي، ولا تُجمَّل.
 </footer>
+<script>
+(function(){
+  // day number and days left are computed at render time from the 28 December start,
+  // in Cairo local days, so the page cannot freeze on yesterday's number.
+  var START = '2026-12-28', TOTAL = 10;
+  function ymd(d){
+    try { return d.toLocaleDateString('en-CA', {timeZone:'Africa/Cairo'}); }
+    catch(e){ return d.toISOString().slice(0,10); }
+  }
+  var a = new Date(START + 'T00:00:00Z'), b = new Date(ymd(new Date()) + 'T00:00:00Z');
+  var day = Math.round((b - a) / 86400000) + 1;
+  if (!isFinite(day) || day < 1) day = 1;
+  if (day > TOTAL) day = TOTAL;
+  var left = TOTAL - day;
+  var dEl = document.querySelector('.day');
+  if (dEl) dEl.innerHTML = day + '<span>من 10</span>';
+  var hEl = document.querySelector('.hero-sub');
+  if (hEl) hEl.innerHTML = 'باقي <b>' + left + ' أيام</b> · ينتهي التحدي 7 يناير 2027';
+})();
+</script>
 </body>
 </html>
